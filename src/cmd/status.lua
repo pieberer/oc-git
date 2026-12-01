@@ -1,8 +1,8 @@
 return {
-	name = "status",
-	syntax = "status [path ops]",
-	desc = "Checks differences between a local repository with the repository on GitHub.",
-	run = function(url path)
+	name = "help",
+	syntax = "help",
+	desc = "Displays this.",
+	run = function()
 	
 	end
 }
