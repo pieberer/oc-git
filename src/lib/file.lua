@@ -1,12 +1,19 @@
 local fs = require('filesystem')
-local shell = require('shell')
+local sh = require('shell')
 
-local PATH = ''
+local path = ''
 
 local file = {}
 
 function getPath()
 	return path
+end
+function setPath(new)
+	if fs.exists(new) then
+		sh.setWorkingDirectory(new)
+		path = new
+	end
+	return fs.exists(new)
 end
 
 return file

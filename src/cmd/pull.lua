@@ -1,6 +1,6 @@
 return {
 	name = "pull",
-	syntax = "pull [path ops]",
+	syntax = "pull",
 	desc = "Pull changes from a repository online.",
 	run = function()
 	
