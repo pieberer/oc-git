@@ -1,14 +1,15 @@
-local shell = require('shell')
-
-local cmdlist = {
+local cmd_list = {
 	help = require("cmd/help")
+	clone = require("cmd/clone")
+	pull = require("cmd/pull")
+	status = require("cmd/status")
 }
 
 local args = {...}
 
-local task = cmdlist[args[1]]
+local task = cmd_list[args[1]]
 if task then
-	task.run(args)
+	task.run(args:remove(1))
 else
-	print("Unknown command: " .. tostring(args[1]) .. ". Check help for commands.")
+	print("Unknown command: " .. tostring(args[1]) .. ". Type help for commands.")
 end

@@ -6,14 +6,14 @@ return {
 	desc = "Shows all commands.",
 	run = function()
 		local str = ""
-		for i, cmd in ipairs(commands) do
+		for _, cmd in ipairs(commands) do
 			str = cmd["name"]
-			local j = 8 - #str
-			for k = 1, j do
+			for k = 1, 10 - #str do
 				str = str .. " "
 			end
 			str = str .. cmd["desc"]
 		end
-		print("help    Displays this message.")
+		print("help      Displays this message.")
+		print("\nI do have to remind again that this is a very simple program that is made by an amateur.")
 	end
 }

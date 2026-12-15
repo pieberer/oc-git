@@ -2,14 +2,13 @@ local fs = require("filesystem")
 
 local default = "/user/git/"
 local function dir(path)
-	fs.makeDirectory(default .. path)
 end
 
 if not fs.exists(default) then
-	dir("")
-	dir("bin")
-	dir("lib")
-	dir("cmd")
+	fs.makeDirectory(default .. path)
+	fs.makeDirectory(default .. "bin")
+	fs.makeDirectory(default .. "lib")
+	fs.makeDirectory(default .. "cmd")
 end
 
 env = os.getenv()
