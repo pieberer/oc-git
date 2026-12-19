@@ -1,3 +1,5 @@
+local shell = require("shell")
+
 local cmd_list = {
 	help = require("cmd/help")
 	clone = require("cmd/clone")
@@ -5,7 +7,7 @@ local cmd_list = {
 	status = require("cmd/status")
 }
 
-local args = {...}
+local args = shell.parse{...}
 
 local task = cmd_list[args[1]]
 if task then

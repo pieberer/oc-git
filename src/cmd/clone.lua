@@ -1,3 +1,6 @@
+local shell = require("shell")
+local fs = require("filesystem")
+
 return {
 	name = "clone",
 	syntax = "clone [url] [branch] [path]",
@@ -5,11 +8,11 @@ return {
 	run = function(args)
 		if not args then
 			print([[
-				Syntax:
-					clone [url] [branch] [path]
-				Note: URL must be to the master branch, the branch is inputted separately.
+				usage: git clone <url> <path> <branch>
 			]])
-			os.exit()
+			return
 		end
+		
+		
 	end
 }
